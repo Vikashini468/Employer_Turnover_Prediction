@@ -1,0 +1,12 @@
+
+Tools & Libraries:
+
+Python 3.9
+
+Pandas, NumPy
+
+Scikit-learn
+
+Matplotlib, Seaborn
+
+Imbalanced-learn (SMOTE, undersampling)
